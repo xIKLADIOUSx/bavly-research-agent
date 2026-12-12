@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+artifacts/
+node_modules/
+.playwright-cli/
+output/
+.ruff_cache/

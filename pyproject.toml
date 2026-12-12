@@ -1,0 +1,25 @@
+[project]
+name = "bavly-research-agent"
+version = "0.1.0"
+description = "A step-by-step LangGraph deep research learning project"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "fastapi>=0.168.0",
+    "httpx>=0.29.0",
+    "langchain>=1.0,<2",
+    "langchain-mcp-adapters>=0.3.2",
+    "langchain-openai>=1.0,<2",
+    "langgraph>=1.0,<2",
+    "mcp<2",
+    "pydantic>=2.0,<3",
+    "python-dotenv>=1.0,<2",
+    "streamlit>=1.68.0",
+    "uvicorn>=0.56.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

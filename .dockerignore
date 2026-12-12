@@ -1,0 +1,8 @@
+*
+!src/**
+!app/**
+!mcp_servers/**
+!package*.json
+!pyproject.toml
+!uv.lock
+**/__pycache__

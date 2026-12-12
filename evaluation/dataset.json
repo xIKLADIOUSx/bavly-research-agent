@@ -1,0 +1,142 @@
+[
+  {
+    "question": "How do Python asyncio.gather and TaskGroup differ on failure?",
+    "criteria": [
+      "TaskGroup",
+      "cancel"
+    ]
+  },
+  {
+    "question": "How does SQLite WAL affect readers and writers?",
+    "criteria": [
+      "read",
+      "writer"
+    ]
+  },
+  {
+    "question": "What does HTTP status 404 mean?",
+    "criteria": [
+      "not found",
+      "resource"
+    ]
+  },
+  {
+    "question": "What do DNS MX records specify?",
+    "criteria": [
+      "mail",
+      "priority"
+    ]
+  },
+  {
+    "question": "How does Python enumerate work?",
+    "criteria": [
+      "index",
+      "value"
+    ]
+  },
+  {
+    "question": "What does git fetch do compared with pull?",
+    "criteria": [
+      "merge",
+      "remote"
+    ]
+  },
+  {
+    "question": "How does gzip reduce data size?",
+    "criteria": [
+      "compression",
+      "lossless"
+    ]
+  },
+  {
+    "question": "What distinguishes TCP from UDP?",
+    "criteria": [
+      "order",
+      "delivery"
+    ]
+  },
+  {
+    "question": "How do solar panels generate electricity?",
+    "criteria": [
+      "light",
+      "cell"
+    ]
+  },
+  {
+    "question": "Why does Earth have seasons?",
+    "criteria": [
+      "tilt",
+      "orbit"
+    ]
+  },
+  {
+    "question": "What causes a lunar eclipse?",
+    "criteria": [
+      "shadow",
+      "Earth"
+    ]
+  },
+  {
+    "question": "What is the role of chlorophyll in plants?",
+    "criteria": [
+      "light",
+      "photosynthesis"
+    ]
+  },
+  {
+    "question": "How do bees pollinate flowers?",
+    "criteria": [
+      "pollen",
+      "flower"
+    ]
+  },
+  {
+    "question": "Why does ice float on water?",
+    "criteria": [
+      "density",
+      "solid"
+    ]
+  },
+  {
+    "question": "What causes ocean tides?",
+    "criteria": [
+      "moon",
+      "gravity"
+    ]
+  },
+  {
+    "question": "How does a heat pump warm a house?",
+    "criteria": [
+      "heat",
+      "transfer"
+    ]
+  },
+  {
+    "question": "How do precision and recall differ?",
+    "criteria": [
+      "positive",
+      "negative"
+    ]
+  },
+  {
+    "question": "How does a median differ from a mean?",
+    "criteria": [
+      "middle",
+      "average"
+    ]
+  },
+  {
+    "question": "How does a relational primary key work?",
+    "criteria": [
+      "unique",
+      "null"
+    ]
+  },
+  {
+    "question": "What are the main stages of the water cycle?",
+    "criteria": [
+      "evaporation",
+      "condensation"
+    ]
+  }
+]

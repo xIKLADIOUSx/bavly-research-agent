@@ -1,0 +1,15 @@
+services:
+  api:
+    build: .
+    env_file: .env
+    ports: ["127.0.0.1:8117:8117"]
+    volumes: ["research:/app/artifacts"]
+  ui:
+    build: .
+    command: streamlit run app/ui.py --server.address=0.0.0.0 --server.headless=true
+    environment:
+      RESEARCH_API: http://api:8117
+    ports: ["127.0.0.1:8507:8501"]
+    depends_on: [api]
+volumes:
+  research: {}
